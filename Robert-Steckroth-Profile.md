@@ -21,23 +21,23 @@ IT skills:
   
 ------
 
-### Academics 
+### 🏫 Academics 
 * #### Never completed my associates degree from the community college I attended 
   * **Although it is very close to finished**
 
 * #### Received a Unix system administration degree from the college 
   * **I learned a lot about Unix from them**
 
-### Other technological interests
+### 💻 Other technological interests
 
   * #### Always willing to sit down with [Blender](https://blender.org) for a while
     * **I am getting fairly good at it**
   * #### 🎮 Video games are a lot of fun
     * **Modern Warfare was awesome**
 
-### Family 
+###  👨‍👧‍👧  Family 
   * #### I am not married and have no kids
-    *  👨‍👧‍👧   **This needs to change**
+    * **This needs to change**
     * **One brother whom is a year younger than me**
     * **Another older sister and an adopted sister who is the same age as me**
 
