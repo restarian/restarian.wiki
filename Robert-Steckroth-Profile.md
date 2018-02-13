@@ -5,7 +5,7 @@
 | Contact | Info  
 |-|-|
 | Email | [RobertSteckroth@gmail.com](mailto:robertsteckroth@gmail.com)
-| Phone | [517 225 8966](tel:15172258966)
+| Phone | [517 225 8966](tel:+15172258966)
 
 ------
 IT skills:
