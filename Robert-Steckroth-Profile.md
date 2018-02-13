@@ -11,7 +11,7 @@
 IT skills:
 ---
 
-### Javascript 
+### 🥇 Javascript 
   * #### Two to three years of experience working on javascript projects
     * **I am fully capable of creating unit tested asynchronous API modules.**
     * **Having [node  modules](https://nodejs.org/docs/latest/api/modules.html ) and [AMD](https://en.wikipedia.org/wiki/Asynchronous_module_definition) with experience in AMDefine and Requirejs.**
@@ -37,13 +37,13 @@ IT skills:
 
 ### Family 
   * #### I am not married and have no kids
-    * 👨‍👧‍👧  **This needs to change**
-    * **One brother who is a year younger than me**
+    *  👨‍👧‍👧   **This needs to change**
+    * **One brother whom is a year younger than me**
     * **Another older sister and an adopted sister who is the same age as me**
 
 ### Skills other than IT
   * #### :triangular_ruler: Skilled in residential wood framing construction 
-    * **I have about three years of experience and know my way around a  site**
+    * **I have about three years of experience and know my way around a home site**
 
- **A picture of me**
+ ** 📷  A picture of me**
   ![Personal Pic](https://lh3.googleusercontent.com/-1-RPxYHirQ0/V5v0f0i8KRI/AAAAAAAACh8/y0ffoCEnDmA2c2kGt7Mq0IZL9XnPMpDEg/w465-h398-n-rw/me_pic_3.jpg)
