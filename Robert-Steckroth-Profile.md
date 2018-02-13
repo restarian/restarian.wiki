@@ -18,7 +18,8 @@ IT skills:
   * #### A year or two working with Nodejs
     * **Usage of both synchronous and asynchronous versions of the node core modules**
     * **The [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  protocol and how Nodejs uses sockets and streams to create it**
-  
+  * #### [NPM](https://npmjs.org) package manager
+   
 ------
 
 ### 🏫 Academics 
