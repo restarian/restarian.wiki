@@ -35,7 +35,7 @@ IT skills:
   * #### 🎮 Video games are a lot of fun
     * **Modern Warfare was awesome**
 
-###  👨‍👧‍👧  Family 
+###  👨‍👧‍👧   Family 
   * #### I am not married and have no kids
     * **This needs to change**
     * **One brother whom is a year younger than me**
