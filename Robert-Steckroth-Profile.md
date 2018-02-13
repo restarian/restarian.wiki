@@ -1,6 +1,6 @@
 ## Javascipt Engineering
 
-**This wiki page contains reference to me (Robert). All information within is targeted towards professional relationships. Feel free to contact me via phone or email with questions pertaining to javascript, nodejs or business propositions.**
+**This wiki page contains reference to me (Robert). All information within is targeted towards professional relationships. Feel free to contact me via phone or email with questions pertaining to Javascript, Nodejs or business propositions.**
 
 | Contact | Info  
 |-|-|
@@ -23,7 +23,7 @@ IT skills:
 
 ### Academics 
 * #### Never completed my associates degree from the community college I attended 
-  * **although it is very close to finished**
+  * **Although it is very close to finished**
 
 * #### Received a Unix system administration degree from the college 
   * **I learned a lot about Unix from them**
@@ -32,18 +32,18 @@ IT skills:
 
   * #### Always willing to sit down with [Blender](https://blender.org) for a while
     * **I am getting fairly good at it**
-  * #### Video games are a lot of fun :video_game:
+  * #### 🎮 Video games are a lot of fun
     * **Modern Warfare was awesome**
 
-### Family :family:
+### Family 
   * #### I am not married and have no kids
-    * **This needs to change**
+    * 👨‍👧‍👧  **This needs to change**
     * **One brother who is a year younger than me**
     * **Another older sister and an adopted sister who is the same age as me**
 
 ### Skills other than IT
-  * #### Skilled in residential wood framing construction :triangular_ruler:
+  * #### :triangular_ruler: Skilled in residential wood framing construction 
     * **I have about three years of experience and know my way around a  site**
 
-    
+ **A picture of me**
   ![Personal Pic](https://lh3.googleusercontent.com/-1-RPxYHirQ0/V5v0f0i8KRI/AAAAAAAACh8/y0ffoCEnDmA2c2kGt7Mq0IZL9XnPMpDEg/w465-h398-n-rw/me_pic_3.jpg)
