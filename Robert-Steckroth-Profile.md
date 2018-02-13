@@ -5,23 +5,23 @@
 | Contact | Info  
 |-|-|
 | Email | [RobertSteckroth@gmail.com](mailto:robertsteckroth@gmail.com)
-| Phone | [517 225 8966](tel:1-517-225-8966)
-
-### Some background facts about my
+| Phone | [517 225 8966](tel:+15172258966)
 
 ------
 IT skills:
 ---
 
-### Javascript
+### Javascript 
   * #### Two to three years of experience working on javascript projects
     * **I am fully capable of creating unit tested asynchronous API modules.**
     * **Having [node  modules](https://nodejs.org/docs/latest/api/modules.html ) and [AMD](https://en.wikipedia.org/wiki/Asynchronous_module_definition) with experience in AMDefine and Requirejs.**
   * #### A year or two working with Nodejs
-    * **Usage of both asynchronous and asynchronous versions of nodejs core modules**
-    * **The [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  protocol and how nodejs uses sockets and streams to build create it**
+    * **Usage of both synchronous and asynchronous versions of the node core modules**
+    * **The [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  protocol and how Nodejs uses sockets and streams to create it**
   
 ------
+
+### Academics 
 * #### Never completed my associates degree from the community college I attended 
   * **although it is very close to finished**
 
@@ -32,17 +32,17 @@ IT skills:
 
   * #### Always willing to sit down with [Blender](https://blender.org) for a while
     * **I am getting fairly good at it**
-  * #### Video games are a lot of fun
+  * #### Video games are a lot of fun :video_game:
     * **Modern Warfare was awesome**
 
-### Family
+### Family :family:
   * #### I am not married and have no kids
-    * **This needs to change :family:**
+    * **This needs to change**
     * **One brother who is a year younger than me**
     * **Another older sister and an adopted sister who is the same age as me**
 
 ### Skills other than IT
-  * #### Skilled in residential wood framing construction
+  * #### Skilled in residential wood framing construction :triangular_ruler:
     * **I have about three years of experience and know my way around a  site**
 
     
