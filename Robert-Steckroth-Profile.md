@@ -23,7 +23,7 @@ IT skills:
     * **Things like the three types of dependency and what the lock file does are difficult to master.**
   * #### [git](https://git-scm.com) repository
     * **I do not claim to be the best at managing a git repository but I am experienced enough to use it comfortably. server. I know stuff like: *staging*, *checkout*, *rebase*, *reset*, *config* and *submodules*.** 
-    * **Have created self-hosted bare-bones git repositories that used existing client encrypted certifications to an HTTPS.
+    * **Have created self-hosted bare-bones git repositories that used existing client encrypted certifications to an HTTPS.**
 
 
 
