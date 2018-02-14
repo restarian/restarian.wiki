@@ -22,7 +22,7 @@ IT skills:
     * **This program has a deceptively steep learning curve and requires experience to use. I am versed with all the intricate behaviors that comprise NPM**
     * **Things like the three types of dependency and what the lock file does are difficult to master.**
   * #### [git](https://git-scm.com) repository
-    * **I do not claim to be the best at managing a git repository but I am experienced enough to use it comfortably. server. I know stuff like: *staging*, *checkout*, *rebase*, *reset*, *config* and *submodules*.** 
+    * **I do not claim to be the best at managing a git repository but do retain enough experienced enough to use it comfortably. Things like: *staging*, *checkout*, *rebase*, *reset*, *config* and *submodules* are in my tool bag.** 
     * **Have created self-hosted bare-bones git repositories that used existing client encrypted certifications to an HTTPS.**
 
 
@@ -30,7 +30,6 @@ IT skills:
 ### 🏫 Academics 
 * #### Never completed my associates degree from the community college I attended 
   * **Although it is very close to finished**
-i
 * #### Received a Unix system administration degree from the college 
   * **I learned a lot about Unix from them**
 
@@ -41,7 +40,7 @@ i
   * #### 🎮 Video games are a lot of fun
     * **Modern Warfare was awesome**
 
-###  👨‍👧‍👧  Family
+###  👨‍👧‍👧   Family
   * #### I am not married and have no kids
     * **This needs to change**
     * **One brother whom is a year younger than me**
