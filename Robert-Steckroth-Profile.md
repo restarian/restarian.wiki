@@ -13,19 +13,24 @@ IT skills:
 
 ### 🥇 Javascript 
   * #### Two to three years of experience working on javascript projects
-    * **I am fully capable of creating unit tested asynchronous API modules.**
-    * **Having [node  modules](https://nodejs.org/docs/latest/api/modules.html ) and [AMD](https://en.wikipedia.org/wiki/Asynchronous_module_definition) with experience in AMDefine and Requirejs.**
+    * **Adept with the creation of unit tested asynchronous API modules.**
+    * **Vast background with [node  modules](https://nodejs.org/docs/latest/api/modules.html ) and [AMD](https://en.wikipedia.org/wiki/Asynchronous_module_definition) with experience in AMDefine and Requirejs.**
   * #### A year or two working with Nodejs
     * **Usage of both synchronous and asynchronous versions of the node core modules**
-    * **The [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  protocol and how Nodejs uses sockets and streams to create it**
+    * **The [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  protocol and how Nodejs uses sockets and streams to create it.**
   * #### [NPM](https://npmjs.org) package manager
-   
-------
+    * **This program has a deceptively steep learning curve and requires experience to use. I am versed with all the intricate behaviors that comprise NPM**
+    * **Things like the three types of dependency and what the lock file does are difficult to master.**
+  * #### [git](https://git-scm.com) repository
+    * **I do not claim to be the best at managing a git repository but I am experienced enough to use it comfortably. server. I know stuff like: *staging*, *checkout*, *rebase*, *reset*, *config* and *submodules*.** 
+    * **Have created self-hosted bare-bones git repositories that used existing client encrypted certifications to an HTTPS.
+
+
 
 ### 🏫 Academics 
 * #### Never completed my associates degree from the community college I attended 
   * **Although it is very close to finished**
-
+i
 * #### Received a Unix system administration degree from the college 
   * **I learned a lot about Unix from them**
 
