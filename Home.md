@@ -3,4 +3,4 @@
 Less or more the best.
 
 
-  * ** **
+  * *
